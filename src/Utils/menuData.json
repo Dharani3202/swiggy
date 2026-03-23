@@ -1,0 +1,25 @@
+{
+    "cards":
+    {
+        "Card":
+        {
+            "@type":"ItemCategory",
+            "CategoryName":""
+        },
+        "Card":
+        {
+            "@type":"ItemCategory",
+            "CategoryName":""
+        },
+        "Card":
+        {
+            "@type":"ItemCategory",
+            "CategoryName":""
+        },
+        "Card":{
+            "@type":"Menu",
+            "RestrauntName":"Dharani Restraunt",
+            "MenuList":["Idli","Sambhar","Chutney"]
+        }
+    }
+}
